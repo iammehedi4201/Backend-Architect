@@ -22,7 +22,7 @@
     "cli": "tsx  ./script/index.ts"
   },
   "dependencies": {
-    "@aws-sdk/client-s3": "^3.955.0",
+    "@aws-sdk/client-s3": "^3.1005.0",
     "bcrypt": "^6.0.0",
     "cloudinary": "^2.7.0",
     "compression": "^1.7.5",
